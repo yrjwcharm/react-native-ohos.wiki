@@ -4,7 +4,7 @@ Could not compute dependency graph: MsgHandlingError(message: "unable to initiat
 
 *解决方案*
 
- - 2.rm -rf Pods
+ - 1.rm -rf Pods
 
- - 1.rm -rf ~/Library/Developer/Xcode/DerivedData/*
+ - 2.rm -rf ~/Library/Developer/Xcode/DerivedData/*
 
